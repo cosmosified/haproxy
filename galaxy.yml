@@ -48,6 +48,7 @@ issues: https://github.com/pfsensible/haproxy/issues
 
 
 build_ignore:
+  - .github
   - .gitignore
   - .travis.yml
   - '*.tar.gz'
