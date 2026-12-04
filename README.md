@@ -4,6 +4,8 @@ This is a set of modules to allow you to configure HAProxy on pfSense firewalls 
 
 ## Installation using ansible galaxy
 
+This collection requires ansible-core 2.14 or later.
+
 To install:
 
 ```
@@ -54,7 +56,7 @@ The following modules are currently available:
 
 The modules assume that you have already installed the haproxy pfSense package.
 
-## [Change Log](https://github.com/pfsensible/haproxy/blob/master/CHANGELOG.rst)
+## [Change Log](https://github.com/pfsensible/haproxy/blob/main/CHANGELOG.rst)
 
 ## Operation
 
